@@ -22,7 +22,7 @@ class Snake(Turtle):
         self.snake_list.append(tini)
     def reset_game(self):
         for s in self.snake_list:
-            self.goto(1000,1000)
+            s.goto(1000,1000)
         self.snake_list.clear()
         self.snakes_object()
         self.head = self.snake_list[0]
